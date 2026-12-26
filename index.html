@@ -1,4 +1,4 @@
-<!doctype html><html lang="zh-Hant"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover"><title>問道長生 V0.14.0 單機開發測試版</title><style>
+<!doctype html><html lang="zh-Hant"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover"><title>問道長生 V0.14.1 單機開發測試版</title><style>
 *{box-sizing:border-box}body{margin:0;background:#e9e7dc;color:#243c32;font:16px system-ui,sans-serif}main{max-width:520px;margin:auto;padding:16px 16px 100px}header{padding:24px 18px;background:#263e35;color:#f5ead0;border-radius:16px;position:relative;overflow:hidden}header svg{position:absolute;inset:0;width:100%;height:100%;opacity:.45}header div{position:relative}h1{letter-spacing:8px;margin:0 0 8px;font-family:serif}h2{font-size:19px;margin:0 0 12px}small{color:#64746a}header small{color:#d4d9c8}.panel{background:#faf8ef;border:1px solid #c9cdbd;border-radius:14px;padding:16px;margin-top:12px}.line{display:flex;justify-content:space-between;gap:8px;align-items:center;margin:9px 0}button{font:inherit;background:#36584a;color:white;border:0;border-radius:9px;padding:12px;cursor:pointer;touch-action:manipulation}button:disabled{opacity:.4}button.secondary{background:#d9e1d2;color:#243c32}progress{width:100%;accent-color:#64846c;height:12px}nav{position:fixed;bottom:0;left:50%;transform:translateX(-50%);width:min(100%,520px);display:flex;background:#263e35;padding:8px 8px calc(8px + env(safe-area-inset-bottom));gap:4px}nav button{flex:1;background:transparent;padding:12px 4px}nav button.active{background:#587566}#log{font-size:14px;line-height:1.7;white-space:pre-line}.wide{width:100%;margin-top:8px}.attributes{display:grid;grid-template-columns:1fr 1fr;gap:8px}.stat{background:#e9ede2;padding:10px;border-radius:8px}.line button{min-width:65px}nav button{font-size:14px}.battle{background:#e5e9dc;padding:12px;border-radius:10px;margin:12px 0}.battle progress{accent-color:#a35d50}details.group{border:1px solid #c9cdbd;border-radius:10px;margin:8px 0;padding:10px;background:#f5f5eb}details.group summary{cursor:pointer;font-weight:600;padding:5px 0}details.group .line{border-top:1px solid #dce0d3;padding-top:8px}.info{background:#b28a38;color:white;border-radius:50%;padding:0;width:24px;height:24px;font-weight:bold;font-size:16px;vertical-align:middle;margin-left:8px}dialog{width:min(90%,440px);border:1px solid #c9cdbd;border-radius:14px;background:#faf8ef;color:#243c32;padding:20px}dialog::backdrop{background:#0008}dialog p{line-height:1.6}dialog .line button{flex:1}.exchange-item{border-top:1px solid #dce0d3;padding:12px 0}.exchange-item strong{font-size:17px}.exchange-item small{display:block;margin-top:4px}.exchange-item input{width:100%;min-width:0;font:inherit;font-size:16px;padding:10px;border:1px solid #c9cdbd;border-radius:8px;background:#fff;color:#243c32}.exchange-item .line button{min-width:65px}html,body{height:100%;overflow:hidden;overscroll-behavior:none}main{height:100dvh;display:flex;flex-direction:column;padding:env(safe-area-inset-top) 10px 0;overflow:hidden}header{padding:10px 14px;flex:none}h1{font-size:23px}#stats{flex:none;padding:8px}#page{flex:1;min-height:0;overflow:auto;overscroll-behavior:contain;margin-bottom:8px}main>section:last-child{display:none}nav{position:static;transform:none;width:100%;flex:none}dialog{max-height:85dvh;overflow:auto}input,select{font:inherit;max-width:100%}.geargrid{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}.geargrid button{background:#e5e9dc;color:#243c32;padding:9px;overflow-wrap:anywhere}.line{flex-wrap:wrap}body{background:#101419;color:#e1e4e8}main{max-width:540px;gap:7px;padding:env(safe-area-inset-top) 10px 0}header{background:#202a2d;border:1px solid #424b49;border-radius:12px;padding:10px 14px}header svg{opacity:.18}h1{color:#e0c58a;letter-spacing:5px;margin:0}h2{color:#e0c58a;margin:14px 0 10px;font-size:18px}h2:first-child{margin-top:0}small{color:#a5afb9}header small{color:#b8c0bd}.panel{background:#191e25;border:1px solid #343c46;border-radius:12px;margin:0;padding:12px}#stats{padding:10px}#stats .line{margin:0 0 5px}#stats strong{color:#e0c58a;font-size:15px}.currency{display:flex;justify-content:space-between;gap:8px;color:#e0c58a;font-size:14px;margin:5px 0}#stats small{font-size:12px}#page{margin:0;scrollbar-width:thin;min-height:0}nav{background:#20262e;border-radius:12px 12px 0 0;padding-top:6px}nav button{color:#aeb8c4}nav button.active{background:#3c3325;color:#f0d497}button{background:#403727;color:#f0d497;border:1px solid #665437;padding:9px 10px}button.secondary{background:#292f38;color:#cbd3dc;border-color:#424a55}progress{accent-color:#b89a56}details.group,.battle,.stat,.setcard,.journal{background:#232a33;border:1px solid #39424e;color:#e1e4e8;border-radius:9px;padding:10px}details.group .line,.exchange-item{border-color:#39424e}dialog{background:#191e25;color:#e1e4e8;border-color:#58616c;width:min(96%,500px);padding:14px}input,select,.exchange-item input{background:#252c35;color:#e1e4e8;border:1px solid #46505d;border-radius:7px;padding:7px;min-width:0}input[type=checkbox]{accent-color:#b89a56}hr{border:0;border-top:1px solid #39424e;margin:9px 0}.geargrid{gap:8px}.geargrid>div{min-width:0}.geargrid label{font-size:12px;color:#a5afb9}.geargrid button.gearTile,.gearTile{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;width:100%;background:#222831;color:#dbe1e8;border:1px solid var(--quality);font-size:12px;padding:8px 3px;min-height:80px;overflow-wrap:anywhere}.gearicon{display:block;font-size:26px;color:var(--quality,#d8b779);line-height:1.1}.paperdoll{display:grid;grid-template-columns:1fr 1.35fr 1fr;gap:7px}.slot{margin-bottom:6px}.unload{width:100%;font-size:11px;padding:3px;margin-top:2px}.portrait{display:flex;flex-direction:column;align-items:center;text-align:center;gap:6px;color:#e0c58a}.portrait svg{width:100%;max-width:120px}.portrait small{font-size:11px}.stat b{display:block;margin-top:4px}.setcard{margin:8px 0}.setgrid{display:grid;grid-template-columns:repeat(9,1fr);gap:3px}.setgrid span{border:1px solid #46505d;border-radius:4px;text-align:center;padding:5px 0}.compare{display:grid;grid-template-columns:1fr 1fr;gap:8px}.compare>div{min-width:0}.itemcard,.emptygear{display:flex;flex-direction:column;gap:5px;background:#252b34;border:1px solid var(--quality,#46505d);border-radius:8px;padding:8px;margin-top:5px;overflow-wrap:anywhere}.affix{font-size:12px}.affix em{color:#e0c58a;font-style:normal}.affix b{display:block}.journal{margin-top:20px;font-size:13px;line-height:1.7}#page>.line select{flex:1 1 42%} .realmhead,.qiline,.hpLabel,.battleTitle{display:flex;justify-content:space-between;align-items:center;gap:5px}.realmhead b{font-size:13px}.headgrid{display:grid;grid-template-columns:1.4fr 1fr;gap:6px}.headgrid>div{background:#252b34;border-radius:6px;padding:5px 8px;min-width:0}.headgrid b{display:block;font-size:13px;color:#e0c58a;overflow-wrap:anywhere}.headgrid>div:first-child b{color:#e7a298}.qiline{font-size:11px;margin-top:5px}#stats progress{display:block;width:100%;height:7px;margin:4px 0 0}.battleLayout{height:100%;display:flex;flex-direction:column;gap:6px;min-height:0}.battleLayout h2{margin:0}.battleTabs,.battleActions{display:flex;gap:5px;flex:none}.battleTabs button,.battleActions button{flex:1;font-size:12px;padding:6px 3px}.battleLayout .battle{flex:none;padding:7px;margin:0}.battleTitle{font-size:12px;min-height:20px}.hpLabel{font-size:11px;margin-top:3px}.hpTrack{height:6px;background:#353a40;border-radius:4px;overflow:hidden}.hpTrack>div{height:100%}.battleLog{height:38px;overflow:auto;font-size:11px;line-height:16px;margin-top:4px;background:#15191e;padding:3px}.battleResult{height:38px;overflow:auto;font-size:11px;line-height:16px;padding-top:3px}.win{color:#8ec59b}.lose{color:#df8c7e}.mobHeading{font-size:12px;color:#d8b779;flex:none}#mobList{flex:1;min-height:0;overflow:auto;overscroll-behavior:contain;overflow-anchor:none}#mobList .line{flex-wrap:nowrap;font-size:13px}#mobList button{flex:none;font-size:12px}.gearhelp{width:100%;border-collapse:collapse;font-size:13px}.gearhelp td,.gearhelp th{padding:8px 3px;border-bottom:1px solid #39424e;text-align:left}.gearhelp td:last-child,.gearhelp th:last-child{text-align:right}#page:has(.battleLayout){overflow:hidden;padding:8px} @media(max-height:650px){header{padding:5px 10px}header h1{font-size:18px}header small{font-size:10px}main{gap:3px}#stats{padding:5px} .battleLog{height:25px}.battleResult{height:32px}}.pickSteps{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin:8px 0}.duel{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:6px;align-items:center}.fighter{background:#252b34;border-radius:8px;padding:8px;display:flex;flex-direction:column;gap:5px;text-align:center;min-width:0}.fighter b,.fighter small{overflow-wrap:anywhere;font-size:12px}.fighter strong{color:#d8b779;font-size:19px}.fighter:last-child strong{color:#df8c7e}.avatar{font-size:32px;color:#d8b779}.vs{color:#b89a56;font-size:12px}.battleLayout .battle{flex:1;min-height:0;display:flex;flex-direction:column;gap:6px;overflow:hidden}.battleLog{flex:1;min-height:28px;height:auto;overflow:auto;overscroll-behavior:contain}.battleResult{flex:none;height:55px;overflow:auto}.battleActions button{padding:10px 3px}.hpTrack{height:9px}.line .info{min-width:24px;width:24px;padding:0}.battleTitle h2{margin:0}.battleTitle button{font-size:12px}.battleLayout{min-height:330px}#page:has(.battleLayout){overflow:auto}.battleTitle{flex:none}.duel{flex:none}@media(max-height:650px){.avatar{font-size:20px}.fighter{gap:2px;padding:4px}.battleResult{height:40px}.battleLayout{min-height:270px}} 
 #stats{padding:6px 9px;margin:0}#stats .currency{margin:2px 0}#stats .qiline{margin-top:2px}.realmhead .settingsBtn{padding:2px 8px;font-size:17px;line-height:1.2}.realmhead b{margin-left:auto}#page .charHead{margin:0 0 5px;display:flex;align-items:center;justify-content:space-between}.charHead h2{margin:0}.charHead button{padding:5px 8px;font-size:12px}.paperdoll{gap:5px;--slotH:clamp(39px,calc((100dvh - 230px)/5),54px)}.paperdoll .slot{margin:0 0 3px;position:relative}.paperdoll .gearTile{height:var(--slotH);min-height:0;padding:2px;gap:0;font-size:10px;line-height:1.1;overflow:hidden}.paperdoll .gearicon{font-size:17px}.paperdoll .gearTile small{font-size:10px}.paperdoll .unload{position:absolute;right:1px;top:1px;width:auto;margin:0;padding:1px 3px;font-size:9px}.portrait{gap:2px;justify-content:center}.portrait svg{height:calc(var(--slotH)*3);max-width:100%;width:100%}.bagLayout{height:100%;display:flex;flex-direction:column;gap:5px;min-height:0}.bagTabs,.bagTools{display:flex;gap:4px;flex:none}.bagTabs button{flex:1;padding:7px 2px;font-size:13px}.bagTools{align-items:center;flex-wrap:wrap}.bagTools button{padding:5px 7px;font-size:12px}.bagScroll{flex:1;min-height:0;overflow:auto;overscroll-behavior:contain}.bagFilters{display:grid;grid-template-columns:1fr 1fr;gap:5px;max-height:35dvh;overflow:auto;flex:none}.bagFilters select{width:100%;font-size:12px}.bagTools .selected,.bagTabs .selected{border-color:#d8b779;color:#f0d497;background:#403727}#page:has(.bagLayout){overflow:hidden}.bagLayout h2{margin:0;font-size:15px}.bagLayout .line{margin:0}.bagTools small{margin-left:auto}
 .logPlayer{color:#91c58a;font-weight:700}.logEnemy{color:#e17c76;font-weight:700}.logDamage{color:#ff9976;font-weight:700}.logCrit{color:#ff5555;font-size:15px;font-weight:800}.logBig{font-size:16px;font-weight:800}.battleLog{color:#b5b5b5;font-size:13px;overflow:auto}.combatSnapshotNote{display:block;flex:none;color:var(--muted,#a9b9b3);font-size:11px;line-height:1.35;margin:0 0 5px;padding:4px 6px;border-left:2px solid #a38e5a;background:rgba(181,158,104,.07)}
@@ -1104,11 +1104,11 @@ body:has(#modal[open]) #page .gearArt,#modal .staticGear .gearArt{filter:none!im
 .qty138{display:grid;grid-template-columns:40px minmax(0,1fr) 40px 65px;gap:6px;align-items:center;margin:12px 0}.qty138 input{width:100%;min-width:0;text-align:center;font-size:18px}
 </style>
 <script>
-/* Common, platform-independent save envelope. Gameplay schema (version:300)
- * remains independent of envelope schema. Never use Math.random for identity. */
+/* Platform-independent save envelope. CRC-32 detects accidental corruption,
+ * not malicious editing. Gameplay version 300 remains unchanged. */
 (function(root){
   'use strict';
-  const SCHEMA_VERSION=1, GAME_SCHEMA_MAX=300;
+  const SCHEMA_VERSION=2, GAME_SCHEMA_MAX=300;
   const UUID=/^[0-9a-f]{8}-[0-9a-f]{4}-4[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/i;
   const isObject=v=>v!==null&&typeof v==='object'&&!Array.isArray(v);
   const validUUID=v=>typeof v==='string'&&UUID.test(v);
@@ -1119,41 +1119,69 @@ body:has(#modal[open]) #page .gearArt,#modal .staticGear .gearArt{filter:none!im
     const h=Array.from(bytes,b=>b.toString(16).padStart(2,'0')).join('');
     return [h.slice(0,8),h.slice(8,12),h.slice(12,16),h.slice(16,20),h.slice(20)].join('-');
   }
+  const crcTable=Uint32Array.from({length:256},(_,i)=>{let c=i;for(let j=0;j<8;j++)c=(c>>>1)^((c&1)?0xedb88320:0);return c>>>0});
+  function crc32(text){let c=0xffffffff;for(let i=0;i<text.length;i++){let v=text.charCodeAt(i);c=(c>>>8)^crcTable[(c^v)&255];c=(c>>>8)^crcTable[(c^(v>>>8))&255]}return ((c^0xffffffff)>>>0).toString(16).padStart(8,'0')}
   function validateState(state,maxLevel){
     if(!isObject(state)||!Number.isInteger(state.level)||state.level<0||state.level>maxLevel)throw Error('存檔境界資料無效');
     if(state.version!=null&&(!Number.isInteger(state.version)||state.version<0||state.version>GAME_SCHEMA_MAX))throw Error('不支援的遊戲存檔版本');
     return state;
   }
-  function encode(kind,identity,data,edition='offline'){
-    if(!['full','quick'].includes(kind)||!validUUID(identity.playerUUID)||!validUUID(identity.saveUUID)||!isObject(data))throw Error('無效的存檔識別或資料');
-    return JSON.stringify({schemaVersion:SCHEMA_VERSION,edition,kind,playerUUID:identity.playerUUID,saveUUID:identity.saveUUID,data});
+  function validateCurrent(state,maxLevel,full=true){
+    validateState(state,maxLevel);
+    if(state.version!==GAME_SCHEMA_MAX||!Number.isFinite(state.time)||state.time<0)throw Error('遊戲存檔版本或時間無效');
+    for(const k of ['stone','jade','qi','ess','insightPoints'])if(!Number.isFinite(state[k])||state[k]<0)throw Error('無效的資源欄位：'+k);
+    for(const k of ['items','equip','sets','dao','daoPair','refine','oils','trialEss'])if(!Array.isArray(state[k]))throw Error('缺少必要陣列：'+k);
+    if(!isObject(state.arena)||!isObject(state.stock)||typeof state.playerName131!=='string'||!state.playerName131.trim()||state.playerName131.length>16)throw Error('角色存檔結構無效');
+    if(full&&(typeof state._snapshotID!=='string'||!state._snapshotID||!Array.isArray(state.arena.npcs)||state.arena.npcs.length!==4||!state.arena.npcs.every(Array.isArray)))throw Error('缺少完整快照或 NPC 資料');
+    if(!Array.isArray(state.arena.common132)||!isObject(state.lundao132)||!isObject(state.titles132))throw Error('競技或論道資料不完整');
+    return state;
   }
-  function decode(raw,kind,edition='offline'){
+  function payload(kind,identity,data,edition,createdAt){
+    return {schemaVersion:SCHEMA_VERSION,edition,kind,playerUUID:identity.playerUUID,saveUUID:identity.saveUUID,nameConfirmed:identity.nameConfirmed,createdAt,data};
+  }
+  function encode(kind,identity,data,edition='offline',createdAt=Date.now()){
+    if(!['full','quick'].includes(kind)||!validUUID(identity.playerUUID)||!validUUID(identity.saveUUID)||typeof identity.nameConfirmed!=='boolean'||!isObject(data)||!Number.isFinite(createdAt))throw Error('無效的存檔識別或資料');
+    const p=payload(kind,identity,data,edition,createdAt);
+    return JSON.stringify({...p,checksum:crc32(JSON.stringify(p))});
+  }
+  function decode(raw,kind,edition='offline',allowLegacy=false){
     const e=JSON.parse(raw);
-    if(!isObject(e)||e.schemaVersion!==SCHEMA_VERSION)throw Error('不支援的存檔格式版本');
+    if(!isObject(e)||(e.schemaVersion!==SCHEMA_VERSION&&!(allowLegacy&&e.schemaVersion===1)))throw Error('不支援的存檔格式版本');
     if(e.edition!==edition||e.kind!==kind||!validUUID(e.playerUUID)||!validUUID(e.saveUUID)||!isObject(e.data))throw Error('存檔格式或識別資料無效');
+    if(e.schemaVersion===1)return {...e,nameConfirmed:true};
+    if(typeof e.nameConfirmed!=='boolean'||!Number.isFinite(e.createdAt)||e.createdAt<0||e.checksum!==crc32(JSON.stringify(payload(e.kind,e,e.data,e.edition,e.createdAt))))throw Error('存檔完整性校驗失敗');
     return e;
   }
   function sameIdentity(a,b){return a.playerUUID===b.playerUUID&&a.saveUUID===b.saveUUID}
-  root.WendaoSaveSchema=Object.freeze({SCHEMA_VERSION,GAME_SCHEMA_MAX,validUUID,makeUUID,validateState,encode,decode,sameIdentity});
+  function normalizeName(v){if(typeof v!=='string')throw Error('請輸入角色名稱');v=v.trim();if(!v||v.length>16||/[\x00-\x1f\x7f]/.test(v))throw Error('請輸入 1–16 字元的有效名稱');return v}
+  root.WendaoSaveSchema=Object.freeze({SCHEMA_VERSION,GAME_SCHEMA_MAX,validUUID,makeUUID,validateState,validateCurrent,encode,decode,sameIdentity,normalizeName,crc32});
 })(typeof globalThis!=='undefined'?globalThis:this);
 
 </script>
 <script>
-/* Offline implementation of the common engine storage contract.
- * Legacy keys are read-only. New keys belong exclusively to the offline branch. */
+/* Offline platform: versioned integrity, one rotating verified full backup,
+ * import/export, and name onboarding. Original V0.13.8 keys remain read-only. */
 (function(root){
   'use strict';
   const schema=root.WendaoSaveSchema;
   const LEGACY_FULL='wendao-web-v1', LEGACY_QUICK=LEGACY_FULL+'-quick-v070';
-  const FULL='wendao-offline-v1-full', QUICK='wendao-offline-v1-quick';
-  const LABEL='V0.14.0 單機開發測試版';
-  function createOfflinePlatform({store,cryptoSource,notify=()=>{}}){
-    let backend,identity=null,source='new',prepared=false,startup=true,failed=false,maxLevel,full=null,quick=null;
+  const FULL='wendao-offline-v1-full', QUICK='wendao-offline-v1-quick', BACKUP='wendao-offline-v1-backup';
+  const LABEL='V0.14.1 單機開發測試版', INTERVAL=600000, MAX_IMPORT=10*1024*1024;
+  function createOfflinePlatform({store,cryptoSource,notify=()=>{},clock=()=>Date.now()}){
+    let backend,identity=null,source='new',prepared=false,startup=true,failed=false,halted=false,maxLevel,full=null,quick=null,expectedFull=null,expectedQuick=null,lastBackup=0,backupError='',hooks=null;
     const pending=new Map();
-    const getBackend=()=>backend??=(typeof store==='function'?store():store);
-    const warn=(message)=>{try{notify(message)}catch(e){console.error(e)}};
-    const parseFull=(raw)=>schema.validateState(JSON.parse(raw),maxLevel);
+    const db=()=>backend??=(typeof store==='function'?store():store);
+    const warn=(m)=>{try{notify(m)}catch(e){console.error(e)}};
+    const ident=e=>({playerUUID:e.playerUUID,saveUUID:e.saveUUID,nameConfirmed:e.nameConfirmed});
+    const checked=(raw,kind,legacy=false)=>schema.decode(raw,kind,'offline',legacy);
+    const pack=(kind,data,id=identity)=>schema.encode(kind,id,data,'offline',clock());
+    const merge=(f=full,q=quick)=>q&&q.base===f?._snapshotID?{...q.state,arena:{...q.state.arena,npcs:f.arena.npcs},_snapshotID:f._snapshotID}:f;
+    function checkCurrent(raw,kind,allowLegacy=false){
+      const e=checked(raw,kind,allowLegacy);
+      if(kind==='full') e.schemaVersion===1?schema.validateState(e.data,maxLevel):schema.validateCurrent(e.data,maxLevel,true);
+      else e.schemaVersion===1?schema.validateState(e.data.state,maxLevel):schema.validateCurrent(e.data.state,maxLevel,false);
+      return e;
+    }
     function legacyCompact(raw,main){
       if(raw===null)return null;
       try{
@@ -1164,90 +1192,203 @@ body:has(#modal[open]) #page .gearArt,#modal .staticGear .gearArt{filter:none!im
       }catch(e){console.warn('舊版快照不可用，保留完整存檔',e)}
       return null;
     }
-    function prepare(max){
-      if(prepared)return;
-      maxLevel=max;
-      const db=getBackend();
-      const f=db.getItem(FULL),q=db.getItem(QUICK);
-      if(f!==null){
-        const e=schema.decode(f,'full');full=schema.validateState(e.data,max);
-        identity={playerUUID:e.playerUUID,saveUUID:e.saveUUID};source='offline';
-        if(q!==null){
-          const c=schema.decode(q,'quick');
-          if(c.data.base===full._snapshotID){
-            if(!schema.sameIdentity(e,c)||!c.data.state?.arena||!full.arena?.npcs)throw Error('單機快照與完整存檔不相容');
-            schema.validateState(c.data.state,max);quick=c.data;
-          } // Different snapshot ID may remain after a successful full save.
-        }
-      } else {
-        if(q!==null)throw Error('缺少單機完整存檔；已停止寫入以保護快照');
-        const old=db.getItem(LEGACY_FULL),oldQuick=db.getItem(LEGACY_QUICK);
-        if(old!==null){full=parseFull(old);quick=legacyCompact(oldQuick,full);source='legacy'}
-        else if(oldQuick!==null)throw Error('缺少舊版完整存檔；無法只使用快速快照遷移');
-        identity={playerUUID:schema.makeUUID(cryptoSource),saveUUID:schema.makeUUID(cryptoSource)};
-      }
-      prepared=true;
+    function getBackup(){
+      try{const raw=db().getItem(BACKUP);if(raw===null)return null;const e=checkCurrent(raw,'full');return {raw,e}}
+      catch(e){backupError='備份不可用：'+e.message;return null}
     }
-    function keyKind(key){
-      if(key===LEGACY_FULL)return [FULL,'full'];
-      if(key===LEGACY_QUICK)return [QUICK,'quick'];
-      throw Error('非預期的存檔鍵');
+    function prepare(max){
+      if(prepared)return;maxLevel=max;
+      expectedFull=db().getItem(FULL);expectedQuick=db().getItem(QUICK);
+      if(expectedFull!==null){
+        const e=checkCurrent(expectedFull,'full',true);full=e.data;identity=ident(e);source=e.schemaVersion===1?'offline-v1':'offline';
+        if(expectedQuick!==null){
+          const c=checkCurrent(expectedQuick,'quick',e.schemaVersion===1);
+          if(c.data.base===full._snapshotID){
+            if(!schema.sameIdentity(e,c)||e.nameConfirmed!==c.nameConfirmed||!c.data.state?.arena||!full.arena?.npcs)throw Error('單機快照與完整存檔不相容');
+            quick=c.data;
+          }
+        }
+      }else{
+        if(expectedQuick!==null)throw Error('缺少單機完整存檔；已停止寫入');
+        if(db().getItem(BACKUP)!==null)throw Error('主存檔不存在，但有備份可復原');
+        const old=db().getItem(LEGACY_FULL),oldQuick=db().getItem(LEGACY_QUICK);
+        if(old!==null){full=schema.validateState(JSON.parse(old),max);quick=legacyCompact(oldQuick,full);source='legacy'}
+        else if(oldQuick!==null)throw Error('缺少舊版完整存檔；無法只遷移快速快照');
+        identity={playerUUID:schema.makeUUID(cryptoSource),saveUUID:schema.makeUUID(cryptoSource),nameConfirmed:source!=='new'};
+      }
+      const backup=getBackup();lastBackup=backup?.e.createdAt||0;prepared=true;
+    }
+    function keyKind(key){if(key===LEGACY_FULL)return [FULL,'full'];if(key===LEGACY_QUICK)return [QUICK,'quick'];throw Error('非預期存檔鍵')}
+    function checkConflict(){
+      if(db().getItem(FULL)!==expectedFull||db().getItem(QUICK)!==expectedQuick){
+        failed=true;warn('偵測到其他分頁已修改存檔，已停止此分頁寫入。請重新整理。');throw Error('存檔已被其他分頁修改');
+      }
     }
     function write(key,value){
-      if(failed||!prepared)throw Error('已停止存檔寫入');
-      if(startup)pending.set(key,value);
-      else if(value===null)getBackend().removeItem(key);
-      else getBackend().setItem(key,value);
+      if(failed||halted||!prepared)throw Error('已停止存檔寫入');
+      if(startup){pending.set(key,value);return}
+      checkConflict();
+      try{if(value===null)db().removeItem(key);else db().setItem(key,value)}
+      catch(e){warn('存檔寫入失敗：'+e.message+'。請先匯出備份並檢查儲存空間。');throw e}
+      if(key===FULL)expectedFull=value;else expectedQuick=value;
+    }
+    function backupNow(){
+      if(failed||halted||startup||!prepared||!full)throw Error('目前無法建立備份');
+      checkConflict();const data=merge();schema.validateCurrent(data,maxLevel,true);
+      try{const raw=pack('full',data);db().setItem(BACKUP,raw);lastBackup=clock();backupError='';return true}
+      catch(e){backupError='備份寫入失敗：'+e.message;warn(backupError+'。請使用匯出存檔。');throw e}
+    }
+    function autoBackup(force=false){
+      if(!startup&&!failed&&!halted&&identity?.nameConfirmed&&full&&(force||clock()-lastBackup>=INTERVAL)){
+        try{backupNow()}catch(e){console.warn(e);lastBackup=clock()}
+      }
     }
     const storage={
-      getItem(key){keyKind(key);if(!prepared)throw Error('存檔未初始化');const data=key===LEGACY_FULL?full:quick;return data===null?null:JSON.stringify(data)},
+      getItem(key){
+        keyKind(key);if(!prepared)throw Error('存檔未初始化');let data=key===LEGACY_FULL?full:quick;
+        // No offline rewards accrue before a new character has been named.
+        if(data&&!identity.nameConfirmed){data=key===LEGACY_FULL?{...data,time:clock(),auto:false}:{...data,state:{...data.state,time:clock(),auto:false}}}
+        return data===null?null:JSON.stringify(data)
+      },
       setItem(key,raw){
         const [to,kind]=keyKind(key),data=JSON.parse(raw);
+        // During old-engine startup it can save intermediate migration states.
         if(kind==='full'){schema.validateState(data,maxLevel);if(typeof data._snapshotID!=='string')throw Error('缺少快照識別')}
         else {schema.validateState(data.state,maxLevel);if(!full||data.base!==full._snapshotID)throw Error('快速快照與完整存檔不相容')}
-        write(to,schema.encode(kind,identity,data));if(kind==='full')full=data;else quick=data;
+        write(to,pack(kind,data));if(kind==='full'){full=data;quick=null}else quick=data;
+        if(kind==='quick')autoBackup();
       },
-      removeItem(key){const [to,kind]=keyKind(key);if(kind!=='quick')throw Error('不允許刪除完整存檔');write(to,null);quick=null;}
+      removeItem(key){const [to,kind]=keyKind(key);if(kind!=='quick')throw Error('不允許刪除完整存檔');write(to,null);quick=null;autoBackup()}
     };
-    function startupError(err){
-      failed=true;pending.clear();
-      warn('存檔讀取或遷移失敗：'+(err?.message||err)+'。原存檔未被覆蓋，請保留原始資料並聯絡開發者。');
-    }
+    function startupError(err){failed=true;pending.clear();warn('存檔讀取或遷移失敗：'+(err?.message||err)+'。未覆蓋原存檔，可開啟存檔管理復原。')}
     function finishStartup(){
       if(failed)return false;
       try{
-        // Commit full before quick. A stale quick base is ignored on next read.
-        const db=getBackend();
-        if(!pending.has(FULL))throw Error("啟動時未成功建立完整存檔");
-        db.setItem(FULL,pending.get(FULL));
-        if(pending.has(QUICK)){
-          const v=pending.get(QUICK);if(v===null)db.removeItem(QUICK);else db.setItem(QUICK,v);
-        }
-        source='offline';pending.clear();startup=false;return true;
-      }catch(e){
-        failed=true;pending.clear();warn('單機存檔初始化寫入失敗：'+(e?.message||e)+'。舊版原始存檔未被覆蓋；請勿繼續遊玩後關閉頁面。');return false;
-      }
+        if(!pending.has(FULL))throw Error('啟動時未成功建立完整存檔');
+        schema.validateCurrent(merge(),maxLevel,true);checkConflict();
+        db().setItem(FULL,pending.get(FULL));expectedFull=pending.get(FULL);
+        if(pending.has(QUICK)){const v=pending.get(QUICK);if(v===null)db().removeItem(QUICK);else db().setItem(QUICK,v);expectedQuick=v}
+        source='offline';pending.clear();startup=false;autoBackup();return true;
+      }catch(e){failed=true;pending.clear();warn('單機存檔初始化失敗：'+e.message+'。請開啟存檔管理或匯出原始資料。');return false}
     }
     function newSave(){
-      if(failed||!prepared)throw Error('存檔不可寫入');
-      identity={playerUUID:identity.playerUUID,saveUUID:schema.makeUUID(cryptoSource)};
-      // Engine clears baseID before reset, guaranteeing a new full snapshot.
+      if(failed||!prepared||halted)throw Error('存檔不可寫入');
+      // Preserve the last verified progress before replacing the current character.
+      if(full)backupNow();identity={playerUUID:identity.playerUUID,saveUUID:schema.makeUUID(cryptoSource),nameConfirmed:false};
     }
-    return Object.freeze({releaseLabel:LABEL,storage,prepare,newSave,startupError,finishStartup,
-      status:()=>({prepared,failed,startup,source,...identity,schemaVersion:schema.SCHEMA_VERSION})});
+    function confirmName(name,apply){
+      if(!prepared||failed||halted||identity.nameConfirmed)throw Error('目前不需要建立角色');
+      const valid=schema.normalizeName(name);identity={...identity,nameConfirmed:true};
+      let ok=false;try{ok=!!apply(valid)}finally{if(!ok)identity={...identity,nameConfirmed:false}}
+      if(ok)autoBackup(!getBackup());return ok;
+    }
+    function exportSave(){
+      if(failed||halted||!prepared||!full)throw Error('目前主存檔不可用，請匯出原始資料或備份');
+      checkConflict();const data=merge();schema.validateCurrent(data,maxLevel,true);return pack('full',data);
+    }
+    function importPreview(raw){
+      if(typeof raw!=='string'||raw.length>MAX_IMPORT)throw Error('存檔檔案過大或無效');
+      const e=checkCurrent(raw,'full');return {playerName:e.data.playerName131,level:e.data.level,time:e.data.time,playerUUID:e.playerUUID,saveUUID:e.saveUUID,nameConfirmed:e.nameConfirmed}
+    }
+    function replaceSave(raw){
+      if(typeof raw!=='string'||raw.length>MAX_IMPORT)throw Error('存檔檔案過大或無效');
+      const e=checkCurrent(raw,'full');
+      // Never replace a verified backup with an unverified current save.
+      if(!failed&&!halted&&prepared&&full&&identity.nameConfirmed)backupNow();
+      else if(expectedFull!==db().getItem(FULL)||expectedQuick!==db().getItem(QUICK))throw Error('存檔已被其他分頁修改，請重新整理');
+      const data={...e.data,_snapshotID:schema.makeUUID(cryptoSource)};
+      const next=pack('full',data,ident(e));
+      db().setItem(FULL,next);expectedFull=next;
+      // After the durable full write, stop stale runtime saves before reload.
+      halted=true;
+      try{db().removeItem(QUICK);expectedQuick=null}catch(e){warn('完整存檔已寫入，但舊快照清理失敗；請先保留匯出檔，再重新整理。');throw e}
+      return true;
+    }
+    function restoreBackup(){const b=getBackup();if(!b)throw Error('沒有可用的完整備份');return replaceSave(b.raw)}
+    function verifiedFull(){try{const raw=db().getItem(FULL);return raw?checkCurrent(raw,'full'):null}catch{return null}}
+    function restoreFull(){if(!verifiedFull())throw Error('沒有可用的完整主存檔');return replaceSave(db().getItem(FULL))}
+    function backupInfo(){const b=getBackup();return b?{time:b.e.data.time,createdAt:b.e.createdAt,playerName:b.e.data.playerName131,level:b.e.data.level}:null}
+    function rawExport(){return JSON.stringify({format:'wendao-diagnostic',full:db().getItem(FULL),quick:db().getItem(QUICK),backup:db().getItem(BACKUP),legacyFull:db().getItem(LEGACY_FULL),legacyQuick:db().getItem(LEGACY_QUICK)})}
+    return Object.freeze({releaseLabel:LABEL,storage,prepare,newSave,startupError,finishStartup,confirmName,backupNow,backupInfo,exportSave,importPreview,replaceSave,restoreBackup,restoreFull,verifiedFull:()=>!!verifiedFull(),rawExport,
+      exportBackup:()=>getBackup()?.raw||null,awaitingName:()=>!!identity&&!identity.nameConfirmed,isPaused:()=>failed||halted||!!identity&&!identity.nameConfirmed,
+      registerGame:h=>{hooks=h;root.WendaoSaveUI?.ready(h)},openSaveUI:()=>root.WendaoSaveUI?.open(),afterReset:()=>root.WendaoSaveUI?.nameGate(),
+      status:()=>({prepared,failed,halted,startup,source,...identity,schemaVersion:schema.SCHEMA_VERSION,backupError})});
   }
   root.WendaoCreateOfflinePlatform=createOfflinePlatform;
-  root.WendaoOfflineKeys=Object.freeze({LEGACY_FULL,LEGACY_QUICK,FULL,QUICK});
+  root.WendaoOfflineKeys=Object.freeze({LEGACY_FULL,LEGACY_QUICK,FULL,QUICK,BACKUP});
   if(typeof document!=='undefined'){
     const notify=message=>{
       let n=document.getElementById('wendaoStorageNotice140');
-      if(!n){n=document.createElement('div');n.id='wendaoStorageNotice140';n.setAttribute('role','alert');n.style.cssText='position:fixed;z-index:99999;top:8px;left:8px;right:8px;background:#3a2421;color:#ffddd3;border:1px solid #c87969;border-radius:8px;padding:12px;font-size:14px;line-height:1.5;white-space:normal';document.body.prepend(n);}
+      if(!n){n=document.createElement('div');n.id='wendaoStorageNotice140';n.setAttribute('role','alert');n.style.cssText='position:fixed;z-index:99999;top:8px;left:8px;right:8px;background:#3a2421;color:#ffddd3;border:1px solid #c87969;border-radius:8px;padding:12px;font-size:14px;line-height:1.5';document.body.prepend(n);}
       n.textContent=message;
+      if(root.WendaoSaveUI){let b=document.createElement('button');b.textContent='存檔管理';b.style.marginLeft='8px';b.onclick=()=>root.WendaoSaveUI.open();n.appendChild(b)}
     };
     root.WendaoPlatform=createOfflinePlatform({store:()=>root.localStorage,cryptoSource:root.crypto,notify});
     root.addEventListener('error',e=>{const st=root.WendaoPlatform.status();if(st.startup&&!st.failed)root.WendaoPlatform.startupError(e.error||Error(e.message))});
   }
 })(typeof globalThis!=='undefined'?globalThis:this);
+
+</script>
+<script>
+/* Offline-only file and onboarding UI. No network or payment services. */
+(function(root){
+  'use strict';
+  const platform=root.WendaoPlatform;
+  const doc=root.document;
+  let hooks,manage,nameDialog;
+  function panel(title){
+    const d=doc.createElement('dialog');
+    d.style.cssText='width:min(92vw,440px);max-height:88dvh;overflow:auto;padding:20px;color:#e5e0cf;background:#182520;border:1px solid #a88d55;border-radius:12px;box-sizing:border-box;line-height:1.55;';
+    const h=doc.createElement('h2');h.textContent=title;h.style.cssText='font-size:19px;color:#d9b96f;margin:0 0 12px';d.appendChild(h);doc.body.appendChild(d);return d;
+  }
+  function line(d,text){const p=doc.createElement('p');p.textContent=text;p.style.margin='8px 0';d.appendChild(p);return p}
+  function button(d,label,fn){const b=doc.createElement('button');b.type='button';b.className='wide secondary';b.textContent=label;b.style.cssText='display:block;width:100%;margin:8px 0;min-height:36px';b.onclick=fn;d.appendChild(b);return b}
+  const date=t=>new Date(t).toLocaleString('zh-TW');
+  function download(raw,kind){if(!raw)throw Error('沒有可用的存檔');const url=URL.createObjectURL(new Blob([raw],{type:'application/json'}));const a=doc.createElement('a');a.href=url;a.download='wendao-'+kind+'-'+new Date().toISOString().replace(/[:.]/g,'-')+'.json';doc.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),30000)}
+  function flush(){if(!platform.awaitingName()&&hooks&&!hooks.flush())throw Error('目前進度儲存失敗')}
+  function open(){
+    if(manage?.open)manage.close();if(manage)manage.remove();
+    const st=platform.status(),bad=st.failed||st.halted||st.startup;
+    manage=panel('存檔管理');
+    const d=manage;
+    line(d,bad?'主存檔讀取或寫入異常。請先匯出原始資料，再選擇復原或匯入。':'主存檔：已通過完整性檢查');
+    const b=platform.backupInfo();
+    line(d,b?'本機備份：'+b.playerName+'｜'+date(b.createdAt):'本機備份：無可用備份');
+    if(platform.status().backupError)line(d,platform.status().backupError);
+    line(d,'每 10 分鐘輪替一份本機備份。清除瀏覽器資料前，請先匯出存檔。');
+    const msg=line(d,'');msg.setAttribute('role','status');
+    const run=fn=>()=>{try{fn()}catch(e){msg.textContent=e.message||String(e)}};
+    if(!bad){
+      button(d,'匯出目前存檔',run(()=>{flush();download(platform.exportSave(),'save');msg.textContent='已建立存檔匯出檔。'}));
+      if(!platform.awaitingName())button(d,'立即建立備份',run(()=>{flush();platform.backupNow();open()}));
+    }
+    if(b){
+      button(d,'匯出本機備份',run(()=>download(platform.exportBackup(),'backup')));
+      button(d,'復原本機備份',run(()=>{if(root.confirm('復原 '+b.playerName+' 於 '+date(b.createdAt)+' 的備份？目前進度將被替換。')){if(!bad)flush();platform.restoreBackup();root.location.reload()}}));
+    }
+    if(bad&&platform.verifiedFull())button(d,'復原完整主存檔（捨棄快速快照）',run(()=>{if(root.confirm('使用已通過校驗的完整主存檔，捨棄快速快照？')){platform.restoreFull();root.location.reload()}}));
+    const file=doc.createElement('input');file.type='file';file.accept='.json,application/json';file.hidden=true;d.appendChild(file);
+    button(d,'匯入存檔',()=>file.click());
+    file.onchange=async()=>{const f=file.files?.[0];if(!f)return;try{if(f.size>10*1024*1024)throw Error('存檔檔案超過 10 MB');const raw=await f.text();const p=platform.importPreview(raw);if(root.confirm('匯入角色「'+p.playerName+'」的存檔（'+date(p.time)+'）？目前進度將被替換。')){if(!bad)flush();platform.replaceSave(raw);root.location.reload()}}catch(e){msg.textContent='匯入失敗：'+e.message}finally{file.value=''}};
+    if(bad)button(d,'匯出原始資料（故障排查）',run(()=>download(platform.rawExport(),'diagnostic')));
+    button(d,'返回',()=>d.close());d.showModal();
+  }
+  function nameGate(){
+    if(!platform.awaitingName()||platform.status().failed)return;
+    if(nameDialog?.open)return;
+    nameDialog=panel('創建角色');
+    const d=nameDialog;d.addEventListener('cancel',e=>e.preventDefault());
+    line(d,'請為你的修行角色取名。');
+    const form=doc.createElement('form');d.appendChild(form);
+    const label=doc.createElement('label');label.textContent='角色名稱';form.appendChild(label);
+    const input=doc.createElement('input');input.type='text';input.maxLength=16;input.required=true;input.placeholder='輸入角色名稱';input.autocomplete='off';input.setAttribute('aria-label','角色名稱');input.style.cssText='display:block;width:100%;box-sizing:border-box;margin:8px 0 12px;min-height:40px';label.appendChild(input);
+    const msg=line(form,'1–16 字元');msg.setAttribute('role','status');
+    const start=button(form,'開始修行',()=>{});start.type='submit';
+    form.onsubmit=e=>{e.preventDefault();try{if(!hooks?.confirmName(input.value))throw Error('角色名稱儲存失敗，請重試');d.close();d.remove();nameDialog=null}catch(e){msg.textContent=e.message}};
+    button(d,'匯入既有存檔',open);d.showModal();input.focus();
+  }
+  root.WendaoSaveUI=Object.freeze({ready:h=>{hooks=h;nameGate()},open,nameGate});
+})(globalThis);
 
 </script>
 <script>
@@ -1260,7 +1401,7 @@ function rosterSize(){return s.arena?.npcs?.map(a=>a.length).join(',')||''}
 function readProgress(){WendaoPlatform.prepare(MAX);let old=JSON.parse(WendaoPlatform.storage.getItem(KEY));if(!old)return old;try{let q=JSON.parse(WendaoPlatform.storage.getItem(QUICK_KEY));if(q&&old._snapshotID&&q.base===old._snapshotID&&q.state?.arena&&old.arena?.npcs&&Number.isInteger(q.state.level)&&q.state.level>=0&&q.state.level<=MAX)return {...q.state,arena:{...q.state.arena,npcs:old.arena.npcs}}}catch(e){console.warn('Compact save unavailable',e)}return old}
 function saveFull(){if(s.lundao132)syncLundao132();let stamp=Date.now();s.time=lastSavedAt=stamp;let id=stamp.toString(36)+'-'+Math.random().toString(36).slice(2);try{WendaoPlatform.storage.setItem(KEY,JSON.stringify({...s,arena:s.arena?{...s.arena,npcs:s.arena.npcs.map(roster=>roster.map(({st,...n})=>n))}:s.arena,_snapshotID:id}));baseID=id;baseRoster=s.arena?.npcs;baseRosterSize=rosterSize();try{WendaoPlatform.storage.removeItem?.(QUICK_KEY)}catch(e){}storageOK=true;return true}catch(e){storageOK=false;return false}}
 function save(){rememberNormal133();if(s.lundao132)syncLundao132();let stamp=Date.now();s.time=lastSavedAt=stamp;if(!baseID||baseRoster!==s.arena?.npcs||baseRosterSize!==rosterSize())return saveFull();let {npcs,...arena}=s.arena;try{WendaoPlatform.storage.setItem(QUICK_KEY,JSON.stringify({base:baseID,state:{...s,arena}}));storageOK=true;return true}catch(e){return saveFull()}}
-function autoSave(now){if(now-lastSavedAt>=8000)save()}const next=()=>meta[s.level+1];const cross=()=>next()&&next().step!==meta[s.level].step;const normalGates=gates.filter(i=>meta[i].kind==='major'&&meta[i].step===meta[i-1].step&&meta[i].step<4);const materialCosts=[10,80,120,180,250,350,450,500,550,600,700,750,800,900,0];const cost=()=>materialCosts[normalGates.indexOf(s.level+1)]||0;const baseChance=()=>!cost()?100:meta[s.level].step===1?[100,70,65,60,55,50][normalGates.indexOf(s.level+1)]:[0,0,25,10,5][meta[s.level].step];const chance=()=>Math.min(100,baseChance()+(cost()?s.insight:0));const loss=()=>[0,.1,.2,.3,.5][meta[s.level].step];const prices=[0,10];for(let i=2;i<=MAX;i++)prices[i]=Math.ceil(prices[i-1]*(meta[i].step!==meta[i-1].step?1.5:meta[i].kind==='trial'?1.05:meta[i].kind==='major'?1.25:1.05));for(let i=1;i<=MAX;i++){let g=meta[i].step;if(g>=2)prices[i]=Math.round(needReward(i)*({minor:100,major:400,trial:200}[meta[i].kind]||100));}const minor130=[50,2000,3000,4000,5000,7000,10000,30000,40000,50000,60000,80000,150000,200000,250000,300000,400000];const major130=[0,15,19,23,27,31,35,42,46,50,54,58,67,71,75,79,83,96,97];const big130=[0,1000,10000,15000,25000,40000,60000,200000,150000,200000,250000,350000,1500000,800000,1000000,1300000,1600000,10000000,30000000];for(let i=1;i<=MAX;i++){let k=major130.indexOf(i);if(k>=0)prices[i]=big130[k];else if(meta[i].kind==='minor')prices[i]=minor130[major130.findLastIndex(v=>v<i)];}for(let [start,fees] of [[39,[50000,100000,150000]],[62,[300000,400000,500000,600000,700000]],[87,[1000000,1250000,1500000,1750000,2000000,2250000,2500000,2750000,3000000]]])fees.forEach((v,j)=>prices[start+j]=v);const fee=()=>prices[s.level+1]||0;const stepName=i=>['','第一步 · 修真','第二步 · 悟道','第三步 · 證道','第四步 · 超脫'][i];const pathName=i=>['','修真','悟道','證道','超脫'][i];const reachedStep=()=>meta[s.level].step;const reachedSteps=()=>Array.from({length:reachedStep()},(_,i)=>i+1);const firstReveal=()=>realms.indexOf('超凡初期');const lastMajor=g=>g<=3?trialStart(g)-3:MAX;const revealStep=()=>Math.min(4,reachedStep()+(reachedStep()<4&&s.level>=lastMajor(reachedStep())?1:0));const headerStep=()=>s.level>=firstReveal()?stepName(reachedStep()):'';const trialNames=[[],['肉身劫','神魂劫','天命劫'],['血肉劫','靈元劫','神念劫','心魔劫','法則劫'],['身','魂','心','命','法','界','因果','輪迴','天道']];function trialFail(){if(!s.trialRun)return;combatLog.push('戰鬥結束');s.level=s.trialRun.start;s.trialProgress[s.trialRun.start]=s.trialRun.index;s.trialRun=null;s.cooldown=Date.now()+60000;enemy=null;s.auto=false;s.hp=maxhp();lastResult='<b class="lose">渡劫失敗，保留已通過進度，60秒後重試。</b>';note('試煉失敗，保留已通過進度，60秒後重試。')}const trialTitle=['','三重命劫','五重道劫','九重天關'];function trialStart(g){return meta.findIndex((x,i)=>x.kind==='trial'&&x.step===g)-1}function trialDone(g){return !!s.trialDone?.[g]||meta[s.level].step>g}function trialReady(g){return g>=1&&g<=3&&s.level===trialStart(g)&&!trialDone(g)}function trialIndex(){return s.trialRun?.index??s.trialProgress[s.level]??0}function trialMonster(g,j,level,st){let base=100*growth[level],a=15*growth[level],survival=g===1&&j===0;let m={name:trialNames[g][j],hp:survival?base*100:base*(2.2+j*.35)*(g===1?1: g===2?1.45:1.9),attack:base*(survival?.055:(.035+j*.003)*(g===1?1:g===2?1.25:1.45)),speed:1,crit:.05,critDamage:1.5,element:survival?.35:(j%3===1?1:.25),reduction:j%4===2?.55:.12,resist:j%4===3?.55:.12,dodge:j%5===4?.25:.05,block:.05,leech:j%5===2?.12:0};if(g===2&&j===3){m.hp=base*3.8;m.attack=base*.065;}if(g===1&&j===1)m.hp=base*2.8;m.hp=Math.round(m.hp);m.attack=Math.round(m.attack);let scale=(g===2&&j===4)?[.87,.94]:(g===3&&j===7)?[.72,.86]:(g===3&&j===4)?[.90,.94]:[1,1];m.hp=Math.round(m.hp*scale[0]);m.attack=Math.round(m.attack*scale[1]);return trialStats130(g,j,m)}function startTrial(){let g=meta[s.level].step,j=trialIndex();if(enemy||arenaBusy||s.auto||!trialReady(g)||Date.now()<s.cooldown||s.stone<trialFee()||s.trialEss[g-1]<j+1)return; s.trialRun={start:s.level,index:j};s.stone-=trialFee();s.auto=false;combatLog=[];let st=stats(),m=trialMonster(g,j,s.level,st),survival=g===1&&j===0;enemy={...makeFight(m),trial:true,name:m.name,max:m.hp,power:m.attack,elapsed:0,step:g,j,survival};s.hp=st.hp;note('開始挑戰 '+m.name)}function trialLimit013(g,j){return g===1&&j===0?30:g===1&&j===1?20:90}function trialCondition013(g,j){let n=trialLimit013(g,j);return g===1&&j===0?'存活'+n+'秒，無須擊殺敵人。':n+'秒內擊殺敵人。'}function stepTrial(dt){let e=enemy,limit=Math.min(e.t+dt,trialLimit013(e.step,e.j)),r=advance(e,limit,true);e.elapsed=e.t;s.hp=e.ph;if(r===-1){trialFail();return}if(r===1||e.survival&&e.t>=trialLimit013(e.step,e.j)){combatLog.push('戰鬥結束');s.trialEss[e.step-1]-=e.j+1;s.trialProgress[s.level]=e.j+1;s.trialRun=null;enemy=null;s.hp=maxhp();if(e.j+1===trialNames[e.step].length){(s.trialDone||={})[e.step]=true;milestone('trial','','',trialTitle[e.step]);lastResult='整組渡劫已通過，請前往修煉突破'}else lastResult='通過 '+e.name+'，準備下一劫';note(lastResult);return}if(!e.survival&&e.t>=limit&&limit===trialLimit013(e.step,e.j))trialFail()}function trialNeed(){if(!next()||next().kind!=='trial')return need();let total=0;for(let i=s.level;i<=s.level+trialNames[meta[s.level].step].length;i++)total+=needAt(i);return total}function trialFee(){return prices[s.level+1+trialIndex()]||0}const exchangeDraft=new Map();function exchangeUnlocked(i){let j=normalGates.indexOf(i),to=normalGates[j+1];return j>=0&&to!==undefined&&s.level>=i&&meta[to].step<=reachedStep()}function exchange(i,n){let j=normalGates.indexOf(i),to=normalGates[j+1];if(!exchangeUnlocked(i)||!to||!Number.isSafeInteger(n)||n<1||n>Math.floor((s.stock[i]||0)/10))return;s.stock[i]-=n*10;s.stock[to]=(s.stock[to]||0)+n;exchangeDraft.delete(i);note('兌換 '+materialName(to)+' ×'+fmt(n));save();render()}function exchangeInput(i,el){exchangeDraft.set(i,el.value);let q=Number(el.value),max=Math.floor((s.stock[i]||0)/10);document.getElementById('exbtn'+i).disabled=!Number.isSafeInteger(q)||q<1||q>max}function exchangeUI(){return normalGates.slice(0,-1).map((i,j)=>({i,j})).filter(({i})=>exchangeUnlocked(i)).map(({i,j})=>{let max=Math.floor((s.stock[i]||0)/10),v=exchangeDraft.get(i)??'1',q=Number(v);return `<div class="exchange-item"><strong>${materialName(normalGates[j+1])}</strong><small>需求：${materialName(i)} · 10:1</small><small>持有 ${fmt(s.stock[i]||0)} · 最多可換 ${fmt(max)}</small><div class="line"><input id="exqty${i}" type="number" inputmode="numeric" min="1" max="${max}" step="1" aria-label="${materialName(normalGates[j+1])}兌換數量" value="${String(v).replace(/[^0-9eE+.-]/g,'')}" oninput="exchangeInput(${i},this)"><button class="secondary" onclick="let e=document.getElementById('exqty${i}');e.value=${max};exchangeInput(${i},e)">最大</button><button id="exbtn${i}" onclick="askExchange(${i},Number(document.getElementById('exqty${i}').value))" ${!Number.isSafeInteger(q)||q<1||q>max?'disabled':''}>兌換</button></div></div>`}).join('')}function act(a,confirmed=false){if(a==='auto'&&enemy&&!s.auto)return;if(a==='retreat'&&!confirmed&&activeChallenge133()){askEscape133();return;}if(a==="break"&&s.lundao132){arenaTick(Date.now());if(s.arena.day!==arenaDay(Date.now())||s.lundao132.week!==week132(Date.now()))return;}if(arenaBusy&&["break","fight","auto","reset"].includes(a))return;if(!confirmed&&['boost2','boost4','testjade','gear'].includes(a)){let desc={boost2:"依當前境界即時扣費，每小時 "+fmt(boostPrice())+" 靈石。",boost4:"消耗 50 仙玉，取得 4 倍修為加速 1 小時。",testjade:"免費領取一次測試資源。",gear:"消耗 "+fmt(50+s.gear*30)+" 靈石強化裝備。"}[a];modal("確認操作",desc,()=>act(a,true));return}tickQi();if(a==='boost2'){s.boostOn130=!s.boostOn130&&s.level>=15&&s.level<MAX&&s.qi<trialNeed()&&(s.stone>0||s.legacyBoost130>0);note(s.boostOn130?'已開啟2倍加速':'已關閉2倍加速')}if(a==='boost4'&&s.level>=15&&s.level<MAX&&s.jade>=50){s.jade-=50;s.boost4+=3600000;note('仙玉修煉加速：4倍，1小時。')}if(a==='testjade'&&!s.testGranted){s.testGranted=true;s.jade+=1e9;s.stone+=1e9;for(const i of normalGates)s.stock[i]=(s.stock[i]||0)+1000;let total=0;for(let i=s.level;i<MAX;i++)total+=needAt(i);s.qi=trialNeed();note('已領取測試資源，請自行突破。')}if(a==='break'&&!enemy&&next()&&peakGate130()&&s.qi>=trialNeed()&&s.stone>=(next().kind==='trial'?prices[s.level+trialNames[meta[s.level].step].length+1]:fee())&&(s.stock[s.level+1]||0)>=cost()&&Date.now()>=s.cooldown){if(next().kind==='trial'){let g=meta[s.level].step;if(trialDone(g)){let from=s.level;s.qi-=trialNeed();s.stone-=prices[s.level+trialNames[g].length+1];s.level+=trialNames[g].length+1;s.insight=0;s.hp=maxhp();s.mode='normal';milestone('realm',realmName(from),realmName(s.level),'',true);note('跨步突破成功！ '+realmName(s.level))}}else{let n=need(),c=cost(),prob=chance();s.stone-=fee();if(c)s.stock[s.level+1]-=c;if(Math.random()*100<prob){s.qi-=n;s.level++;s.boostOn130=false;s.insight=0;s.hp=maxhp();milestone('realm',realmName(s.level-1),realmName(s.level));note('突破成功！ '+realmName(s.level))}else{s.qi-=Math.floor(n*loss());s.insight+=5;note('突破失敗，材料及靈石全數消耗，感悟 +5%。')}}}if(a==='gear'&&!s.trialRun&&s.stone>=50+s.gear*30){s.stone-=50+s.gear*30;s.gear++;syncPlayerHP()}if(a==='fight'&&!s.auto){if(s.mode==='trial')startTrial();else fight();}if(a==='auto'&&s.mode!=='trial'&&!s.trialRun&&mobs[s.target].mode!=='boss'&&mobs[s.target].mode!=='peak'){s.auto=!s.auto;if(s.auto)fight()}if(a==='retreat'&&!arenaBusy){if(enemy?.trial)trialFail();else{if(enemy)combatLog.push('戰鬥結束');enemy=null;s.auto=false;s.hp=maxhp();lastResult='已撤離戰鬥 · 無戰利品';note('已撤離戰鬥。')}}if(a==='reset'&&!confirmed){modal('確認重置','確定清除全部進度？此操作無法復原。',()=>act('reset',true));return}if(a==='reset'&&confirmed){modalCloseAll();WendaoPlatform.newSave();baseID=null;s=fresh();towerRun=null;towerResult=null;towerLast="";arenaBusy=false;init();s.balance053=true;migrate011();arenaInit();migrate043();migrate060();migrate093();migrate010();migrate0111();migrate0120();migrate0124();s.version=300;s.majorTargets=true;s.dao130=true;s.economy130=true;enemy=null;combatLog=[];initPvp132();questView132="home"}save();render()}let modalCurrent=null,modalHistory=[],modalRestoring=false,modalSeq=0;
+function autoSave(now){if(now-lastSavedAt>=8000)save()}const next=()=>meta[s.level+1];const cross=()=>next()&&next().step!==meta[s.level].step;const normalGates=gates.filter(i=>meta[i].kind==='major'&&meta[i].step===meta[i-1].step&&meta[i].step<4);const materialCosts=[10,80,120,180,250,350,450,500,550,600,700,750,800,900,0];const cost=()=>materialCosts[normalGates.indexOf(s.level+1)]||0;const baseChance=()=>!cost()?100:meta[s.level].step===1?[100,70,65,60,55,50][normalGates.indexOf(s.level+1)]:[0,0,25,10,5][meta[s.level].step];const chance=()=>Math.min(100,baseChance()+(cost()?s.insight:0));const loss=()=>[0,.1,.2,.3,.5][meta[s.level].step];const prices=[0,10];for(let i=2;i<=MAX;i++)prices[i]=Math.ceil(prices[i-1]*(meta[i].step!==meta[i-1].step?1.5:meta[i].kind==='trial'?1.05:meta[i].kind==='major'?1.25:1.05));for(let i=1;i<=MAX;i++){let g=meta[i].step;if(g>=2)prices[i]=Math.round(needReward(i)*({minor:100,major:400,trial:200}[meta[i].kind]||100));}const minor130=[50,2000,3000,4000,5000,7000,10000,30000,40000,50000,60000,80000,150000,200000,250000,300000,400000];const major130=[0,15,19,23,27,31,35,42,46,50,54,58,67,71,75,79,83,96,97];const big130=[0,1000,10000,15000,25000,40000,60000,200000,150000,200000,250000,350000,1500000,800000,1000000,1300000,1600000,10000000,30000000];for(let i=1;i<=MAX;i++){let k=major130.indexOf(i);if(k>=0)prices[i]=big130[k];else if(meta[i].kind==='minor')prices[i]=minor130[major130.findLastIndex(v=>v<i)];}for(let [start,fees] of [[39,[50000,100000,150000]],[62,[300000,400000,500000,600000,700000]],[87,[1000000,1250000,1500000,1750000,2000000,2250000,2500000,2750000,3000000]]])fees.forEach((v,j)=>prices[start+j]=v);const fee=()=>prices[s.level+1]||0;const stepName=i=>['','第一步 · 修真','第二步 · 悟道','第三步 · 證道','第四步 · 超脫'][i];const pathName=i=>['','修真','悟道','證道','超脫'][i];const reachedStep=()=>meta[s.level].step;const reachedSteps=()=>Array.from({length:reachedStep()},(_,i)=>i+1);const firstReveal=()=>realms.indexOf('超凡初期');const lastMajor=g=>g<=3?trialStart(g)-3:MAX;const revealStep=()=>Math.min(4,reachedStep()+(reachedStep()<4&&s.level>=lastMajor(reachedStep())?1:0));const headerStep=()=>s.level>=firstReveal()?stepName(reachedStep()):'';const trialNames=[[],['肉身劫','神魂劫','天命劫'],['血肉劫','靈元劫','神念劫','心魔劫','法則劫'],['身','魂','心','命','法','界','因果','輪迴','天道']];function trialFail(){if(!s.trialRun)return;combatLog.push('戰鬥結束');s.level=s.trialRun.start;s.trialProgress[s.trialRun.start]=s.trialRun.index;s.trialRun=null;s.cooldown=Date.now()+60000;enemy=null;s.auto=false;s.hp=maxhp();lastResult='<b class="lose">渡劫失敗，保留已通過進度，60秒後重試。</b>';note('試煉失敗，保留已通過進度，60秒後重試。')}const trialTitle=['','三重命劫','五重道劫','九重天關'];function trialStart(g){return meta.findIndex((x,i)=>x.kind==='trial'&&x.step===g)-1}function trialDone(g){return !!s.trialDone?.[g]||meta[s.level].step>g}function trialReady(g){return g>=1&&g<=3&&s.level===trialStart(g)&&!trialDone(g)}function trialIndex(){return s.trialRun?.index??s.trialProgress[s.level]??0}function trialMonster(g,j,level,st){let base=100*growth[level],a=15*growth[level],survival=g===1&&j===0;let m={name:trialNames[g][j],hp:survival?base*100:base*(2.2+j*.35)*(g===1?1: g===2?1.45:1.9),attack:base*(survival?.055:(.035+j*.003)*(g===1?1:g===2?1.25:1.45)),speed:1,crit:.05,critDamage:1.5,element:survival?.35:(j%3===1?1:.25),reduction:j%4===2?.55:.12,resist:j%4===3?.55:.12,dodge:j%5===4?.25:.05,block:.05,leech:j%5===2?.12:0};if(g===2&&j===3){m.hp=base*3.8;m.attack=base*.065;}if(g===1&&j===1)m.hp=base*2.8;m.hp=Math.round(m.hp);m.attack=Math.round(m.attack);let scale=(g===2&&j===4)?[.87,.94]:(g===3&&j===7)?[.72,.86]:(g===3&&j===4)?[.90,.94]:[1,1];m.hp=Math.round(m.hp*scale[0]);m.attack=Math.round(m.attack*scale[1]);return trialStats130(g,j,m)}function startTrial(){let g=meta[s.level].step,j=trialIndex();if(enemy||arenaBusy||s.auto||!trialReady(g)||Date.now()<s.cooldown||s.stone<trialFee()||s.trialEss[g-1]<j+1)return; s.trialRun={start:s.level,index:j};s.stone-=trialFee();s.auto=false;combatLog=[];let st=stats(),m=trialMonster(g,j,s.level,st),survival=g===1&&j===0;enemy={...makeFight(m),trial:true,name:m.name,max:m.hp,power:m.attack,elapsed:0,step:g,j,survival};s.hp=st.hp;note('開始挑戰 '+m.name)}function trialLimit013(g,j){return g===1&&j===0?30:g===1&&j===1?20:90}function trialCondition013(g,j){let n=trialLimit013(g,j);return g===1&&j===0?'存活'+n+'秒，無須擊殺敵人。':n+'秒內擊殺敵人。'}function stepTrial(dt){let e=enemy,limit=Math.min(e.t+dt,trialLimit013(e.step,e.j)),r=advance(e,limit,true);e.elapsed=e.t;s.hp=e.ph;if(r===-1){trialFail();return}if(r===1||e.survival&&e.t>=trialLimit013(e.step,e.j)){combatLog.push('戰鬥結束');s.trialEss[e.step-1]-=e.j+1;s.trialProgress[s.level]=e.j+1;s.trialRun=null;enemy=null;s.hp=maxhp();if(e.j+1===trialNames[e.step].length){(s.trialDone||={})[e.step]=true;milestone('trial','','',trialTitle[e.step]);lastResult='整組渡劫已通過，請前往修煉突破'}else lastResult='通過 '+e.name+'，準備下一劫';note(lastResult);return}if(!e.survival&&e.t>=limit&&limit===trialLimit013(e.step,e.j))trialFail()}function trialNeed(){if(!next()||next().kind!=='trial')return need();let total=0;for(let i=s.level;i<=s.level+trialNames[meta[s.level].step].length;i++)total+=needAt(i);return total}function trialFee(){return prices[s.level+1+trialIndex()]||0}const exchangeDraft=new Map();function exchangeUnlocked(i){let j=normalGates.indexOf(i),to=normalGates[j+1];return j>=0&&to!==undefined&&s.level>=i&&meta[to].step<=reachedStep()}function exchange(i,n){let j=normalGates.indexOf(i),to=normalGates[j+1];if(!exchangeUnlocked(i)||!to||!Number.isSafeInteger(n)||n<1||n>Math.floor((s.stock[i]||0)/10))return;s.stock[i]-=n*10;s.stock[to]=(s.stock[to]||0)+n;exchangeDraft.delete(i);note('兌換 '+materialName(to)+' ×'+fmt(n));save();render()}function exchangeInput(i,el){exchangeDraft.set(i,el.value);let q=Number(el.value),max=Math.floor((s.stock[i]||0)/10);document.getElementById('exbtn'+i).disabled=!Number.isSafeInteger(q)||q<1||q>max}function exchangeUI(){return normalGates.slice(0,-1).map((i,j)=>({i,j})).filter(({i})=>exchangeUnlocked(i)).map(({i,j})=>{let max=Math.floor((s.stock[i]||0)/10),v=exchangeDraft.get(i)??'1',q=Number(v);return `<div class="exchange-item"><strong>${materialName(normalGates[j+1])}</strong><small>需求：${materialName(i)} · 10:1</small><small>持有 ${fmt(s.stock[i]||0)} · 最多可換 ${fmt(max)}</small><div class="line"><input id="exqty${i}" type="number" inputmode="numeric" min="1" max="${max}" step="1" aria-label="${materialName(normalGates[j+1])}兌換數量" value="${String(v).replace(/[^0-9eE+.-]/g,'')}" oninput="exchangeInput(${i},this)"><button class="secondary" onclick="let e=document.getElementById('exqty${i}');e.value=${max};exchangeInput(${i},e)">最大</button><button id="exbtn${i}" onclick="askExchange(${i},Number(document.getElementById('exqty${i}').value))" ${!Number.isSafeInteger(q)||q<1||q>max?'disabled':''}>兌換</button></div></div>`}).join('')}function act(a,confirmed=false){if(a==='auto'&&enemy&&!s.auto)return;if(a==='retreat'&&!confirmed&&activeChallenge133()){askEscape133();return;}if(a==="break"&&s.lundao132){arenaTick(Date.now());if(s.arena.day!==arenaDay(Date.now())||s.lundao132.week!==week132(Date.now()))return;}if(arenaBusy&&["break","fight","auto","reset"].includes(a))return;if(!confirmed&&['boost2','boost4','testjade','gear'].includes(a)){let desc={boost2:"依當前境界即時扣費，每小時 "+fmt(boostPrice())+" 靈石。",boost4:"消耗 50 仙玉，取得 4 倍修為加速 1 小時。",testjade:"免費領取一次測試資源。",gear:"消耗 "+fmt(50+s.gear*30)+" 靈石強化裝備。"}[a];modal("確認操作",desc,()=>act(a,true));return}tickQi();if(a==='boost2'){s.boostOn130=!s.boostOn130&&s.level>=15&&s.level<MAX&&s.qi<trialNeed()&&(s.stone>0||s.legacyBoost130>0);note(s.boostOn130?'已開啟2倍加速':'已關閉2倍加速')}if(a==='boost4'&&s.level>=15&&s.level<MAX&&s.jade>=50){s.jade-=50;s.boost4+=3600000;note('仙玉修煉加速：4倍，1小時。')}if(a==='testjade'&&!s.testGranted){s.testGranted=true;s.jade+=1e9;s.stone+=1e9;for(const i of normalGates)s.stock[i]=(s.stock[i]||0)+1000;let total=0;for(let i=s.level;i<MAX;i++)total+=needAt(i);s.qi=trialNeed();note('已領取測試資源，請自行突破。')}if(a==='break'&&!enemy&&next()&&peakGate130()&&s.qi>=trialNeed()&&s.stone>=(next().kind==='trial'?prices[s.level+trialNames[meta[s.level].step].length+1]:fee())&&(s.stock[s.level+1]||0)>=cost()&&Date.now()>=s.cooldown){if(next().kind==='trial'){let g=meta[s.level].step;if(trialDone(g)){let from=s.level;s.qi-=trialNeed();s.stone-=prices[s.level+trialNames[g].length+1];s.level+=trialNames[g].length+1;s.insight=0;s.hp=maxhp();s.mode='normal';milestone('realm',realmName(from),realmName(s.level),'',true);note('跨步突破成功！ '+realmName(s.level))}}else{let n=need(),c=cost(),prob=chance();s.stone-=fee();if(c)s.stock[s.level+1]-=c;if(Math.random()*100<prob){s.qi-=n;s.level++;s.boostOn130=false;s.insight=0;s.hp=maxhp();milestone('realm',realmName(s.level-1),realmName(s.level));note('突破成功！ '+realmName(s.level))}else{s.qi-=Math.floor(n*loss());s.insight+=5;note('突破失敗，材料及靈石全數消耗，感悟 +5%。')}}}if(a==='gear'&&!s.trialRun&&s.stone>=50+s.gear*30){s.stone-=50+s.gear*30;s.gear++;syncPlayerHP()}if(a==='fight'&&!s.auto){if(s.mode==='trial')startTrial();else fight();}if(a==='auto'&&s.mode!=='trial'&&!s.trialRun&&mobs[s.target].mode!=='boss'&&mobs[s.target].mode!=='peak'){s.auto=!s.auto;if(s.auto)fight()}if(a==='retreat'&&!arenaBusy){if(enemy?.trial)trialFail();else{if(enemy)combatLog.push('戰鬥結束');enemy=null;s.auto=false;s.hp=maxhp();lastResult='已撤離戰鬥 · 無戰利品';note('已撤離戰鬥。')}}if(a==='reset'&&!confirmed){modal('確認重置','確定重置遊戲並重新建立角色？重置前會保留一份完整備份。',()=>act('reset',true));return}if(a==='reset'&&confirmed){modalCloseAll();try{if(!save())throw Error('目前進度無法儲存');WendaoPlatform.newSave()}catch(e){modal('重置失敗','無法建立重置前備份，已取消重置。',null);return}baseID=null;s=fresh();towerRun=null;towerResult=null;towerLast="";arenaBusy=false;init();init131();s.balance053=true;migrate011();arenaInit();migrate043();migrate060();migrate093();migrate010();migrate0111();migrate0120();migrate0124();s.version=300;s.majorTargets=true;s.dao130=true;s.economy130=true;enemy=null;combatLog=[];initPvp132();questView132="home"}save();render();if(a==='reset'&&confirmed)WendaoPlatform.afterReset()}let modalCurrent=null,modalHistory=[],modalRestoring=false,modalSeq=0;
 const modalNode=()=>document.getElementById('modal');
 let confirmState093=null;
 const confirmNode093=()=>document.getElementById('confirm093');
@@ -1409,7 +1550,7 @@ let swapPage=0;const SWAP_LIMIT=12;function openGearSlot(k,page=0){
 }
 function quickWear(id,k){let pos=document.getElementById('swapList')?.scrollTop||0;equipItem(id,k);if(s.equip[k]===id){openGearSlot(k,swapPage);let el=document.getElementById('swapList');if(el)el.scrollTop=pos}}
 function gearRow(x,k){return `<button class="gearRow" style="--quality:${colors[x.q]}" onclick="detail(${x.id}${k==null?'':','+k})"><span class="gearIdentity">${gearIdentity(x)}${s.equip.includes(x.id)?'<small class="equippedTag">已裝備</small>':''}</span>${gearAffixes(x)}</button>`}
-function openGameSettings(){if(activeChallenge133()){askEscape133(openGameSettings);return}modal('設定','<p>問道長生 '+WendaoPlatform.releaseLabel+'</p><button class="wide secondary" onclick="document.getElementById(\'modal\').close();act(\'reset\')">重置遊戲</button>'+settingsUI('online')+settingsUI('offline'),null)}function openAutoSettings(){modal('自動分解設定',settingsUI('online')+settingsUI('offline'),null)}function bagUI(){let list=s.items.filter(x=>(!filter.g||x.g===filter.g)&&(filter.q<0||x.q===filter.q)&&(filter.k<0||x.k===filter.k)&&(!filter.wt||x.k===0&&(filter.wt===2?isMagic(x):!isMagic(x)))&&(!filter.lock||x.lock)&&((!filter.t&&filter.a<0)||x.f.some(f=>(!filter.t||f.t<=filter.t)&&(filter.a<0||f.k===filter.a)))).sort((a,b)=>Number(s.equip.includes(b.id))-Number(s.equip.includes(a.id))||equipmentOrder(a,b));let sel=(k,arr)=>`<select onchange="setFilter('${k}',+this.value)">${arr.map(([v,n])=>`<option value="${v}" ${filter[k]===v?'selected':''}>${n}</option>`).join('')}</select>`;let active=filter.wt||filter.g||filter.q>=0||filter.k>=0||filter.t||filter.a>=0||filter.lock;return `<div class="bagLayout"><div class="line"><h2>背包</h2><div class="bagCap133"><small>裝備 ${s.items.length}/${bagCap131()}</small><button class="secondary bagPlus133" aria-label="擴充背包" title="擴充背包" onclick="bagExpand133()" ${bagCap131()>=1000?'disabled':''}>＋</button></div></div><div class="bagTabs">${['裝備','材料','丹藥','其他'].map((n,i)=>`<button class="${bagTab===i?'selected':'secondary'}" onclick="switchBag(${i})">${n}</button>`).join('')}</div>${bagTab===0?`<div class="slotTabs">${['全部','武','帽','衣','褲','手','鞋','符','戒'].map((n,i)=>`<button aria-label="${i?slots[i-1]:'全部裝備'}" class="${filter.k===i-1?'selected':'secondary'}" onclick="setFilter('k',${i-1})">${n}</button>`).join('')}</div><div class="bagTools batchTools138"><button class="${active||filterOpen?'selected':'secondary'}" onclick="toggleFilters()">篩選 ${filterOpen?'▲':'▼'}</button><button onclick="batch()">分解所選</button><button onclick="openQuickDis138()">一鍵分解</button><button onclick="openAutoSettings()">自動分解</button></div><div class="bagTools"><small>品質 <button class="info" onclick="qualityHelp()">!</button></small></div>${filterOpen?`<div class="bagFilters">${sel('g',[[0,'全部階級'],...equipmentGrades.map(i=>[i,i+'階'])])}${sel('q',[[-1,'全部品質'],...qs.map((n,i)=>[i,n])])}${sel('k',[[-1,'全部部位'],...slots.slice(0,8).map((n,i)=>[i,n])])}${sel('t',[[0,'不限T級'],...Array.from({length:10},(_,i)=>[i+1,'T'+(i+1)+'或更高'])])}${sel('a',[[-1,'全部詞綴'],...aff.map((n,i)=>[i,n])])}${sel('wt',[[0,'全部武器類型'],[1,'兵刃'],[2,'法器']])}<label><input type="checkbox" ${filter.lock?'checked':''} onchange="setFilter('lock',this.checked)">鎖定</label><button onclick="resetFilters()">重設</button><button onclick="toggleFilters()">收起</button></div>`:''}<div class="bagScroll"><div class="gearRows">${list.map(x=>`<div class="line"><input type="checkbox" class="batch" value="${x.id}" ${protectedItem(x)?'disabled':''}>${gearRow(x)}</div>`).join('')}</div>${list.length?'':'<p>沒有符合條件的裝備</p>'}</div>`:bagTab===1?`<div class="bagScroll">${bagMaterials()}</div>`:bagTab===3?`<div class="bagScroll">${towerBoxesUI()}</div>`:'<div class="bagScroll"><p>目前沒有物品</p></div>'}</div>`}
+function openGameSettings(){if(activeChallenge133()){askEscape133(openGameSettings);return}modal('設定','<p>問道長生 '+WendaoPlatform.releaseLabel+'</p><button class="wide secondary" onclick="WendaoPlatform.openSaveUI()">存檔管理</button><button class="wide secondary" onclick="document.getElementById(\'modal\').close();act(\'reset\')">重置遊戲</button>'+settingsUI('online')+settingsUI('offline'),null)}function openAutoSettings(){modal('自動分解設定',settingsUI('online')+settingsUI('offline'),null)}function bagUI(){let list=s.items.filter(x=>(!filter.g||x.g===filter.g)&&(filter.q<0||x.q===filter.q)&&(filter.k<0||x.k===filter.k)&&(!filter.wt||x.k===0&&(filter.wt===2?isMagic(x):!isMagic(x)))&&(!filter.lock||x.lock)&&((!filter.t&&filter.a<0)||x.f.some(f=>(!filter.t||f.t<=filter.t)&&(filter.a<0||f.k===filter.a)))).sort((a,b)=>Number(s.equip.includes(b.id))-Number(s.equip.includes(a.id))||equipmentOrder(a,b));let sel=(k,arr)=>`<select onchange="setFilter('${k}',+this.value)">${arr.map(([v,n])=>`<option value="${v}" ${filter[k]===v?'selected':''}>${n}</option>`).join('')}</select>`;let active=filter.wt||filter.g||filter.q>=0||filter.k>=0||filter.t||filter.a>=0||filter.lock;return `<div class="bagLayout"><div class="line"><h2>背包</h2><div class="bagCap133"><small>裝備 ${s.items.length}/${bagCap131()}</small><button class="secondary bagPlus133" aria-label="擴充背包" title="擴充背包" onclick="bagExpand133()" ${bagCap131()>=1000?'disabled':''}>＋</button></div></div><div class="bagTabs">${['裝備','材料','丹藥','其他'].map((n,i)=>`<button class="${bagTab===i?'selected':'secondary'}" onclick="switchBag(${i})">${n}</button>`).join('')}</div>${bagTab===0?`<div class="slotTabs">${['全部','武','帽','衣','褲','手','鞋','符','戒'].map((n,i)=>`<button aria-label="${i?slots[i-1]:'全部裝備'}" class="${filter.k===i-1?'selected':'secondary'}" onclick="setFilter('k',${i-1})">${n}</button>`).join('')}</div><div class="bagTools batchTools138"><button class="${active||filterOpen?'selected':'secondary'}" onclick="toggleFilters()">篩選 ${filterOpen?'▲':'▼'}</button><button onclick="batch()">分解所選</button><button onclick="openQuickDis138()">一鍵分解</button><button onclick="openAutoSettings()">自動分解</button></div><div class="bagTools"><small>品質 <button class="info" onclick="qualityHelp()">!</button></small></div>${filterOpen?`<div class="bagFilters">${sel('g',[[0,'全部階級'],...equipmentGrades.map(i=>[i,i+'階'])])}${sel('q',[[-1,'全部品質'],...qs.map((n,i)=>[i,n])])}${sel('k',[[-1,'全部部位'],...slots.slice(0,8).map((n,i)=>[i,n])])}${sel('t',[[0,'不限T級'],...Array.from({length:10},(_,i)=>[i+1,'T'+(i+1)+'或更高'])])}${sel('a',[[-1,'全部詞綴'],...aff.map((n,i)=>[i,n])])}${sel('wt',[[0,'全部武器類型'],[1,'兵刃'],[2,'法器']])}<label><input type="checkbox" ${filter.lock?'checked':''} onchange="setFilter('lock',this.checked)">鎖定</label><button onclick="resetFilters()">重設</button><button onclick="toggleFilters()">收起</button></div>`:''}<div class="bagScroll"><div class="gearRows">${list.map(x=>`<div class="line"><input type="checkbox" class="batch" value="${x.id}" ${protectedItem(x)?'disabled':''}>${gearRow(x)}</div>`).join('')}</div>${list.length?'':'<p>沒有符合條件的裝備</p>'}</div>`:bagTab===1?`<div class="bagScroll">${bagMaterials()}</div>`:bagTab===3?`<div class="bagScroll">${towerBoxesUI()}</div>`:'<div class="bagScroll"><p>目前沒有物品</p></div>'}</div>`}
 
 function batch(){let ids=[...document.querySelectorAll('.batch:checked')].map(x=>+x.value),xs=ids.map(item).filter(x=>x&&!protectedItem(x));if(!xs.length)return;modal('批次分解',`確認分解 ${xs.length}件？<br>煉器精華 +${fmt(xs.reduce((n,x)=>n+essenceYield(x),0))}`,()=>{xs.forEach(dismantle);save();render()})}function setting(k,f,v){s[k][f]=v;save();render()}function toggleSetting(k,f,v){let a=s[k][f];s[k][f]=a.includes(v)?a.filter(x=>x!==v):[...a,v];save();render()}function settingsUI(k){let c=s[k];return `<h2>${k==='online'?'線上':'離線'}設定</h2><label><input type="checkbox" ${c.on?'checked':''} onchange="setting('${k}','on',this.checked)">自動分解</label><p>品質</p>${qs.map((q,i)=>`<label><input type="checkbox" ${c.q.includes(i)?'checked':''} onchange="toggleSetting('${k}','q',${i})">${q}</label> `).join('')}<p>階級</p>${equipmentGrades.map(i=>`<label><input type="checkbox" ${c.g.includes(i)?'checked':''} onchange="toggleSetting('${k}','g',${i})">${i}階</label>`).join('')}<p>保留詞綴 <select onchange="setting('${k}','protect',+this.value)">${Array.from({length:11},(_,i)=>`<option value="${i}" ${c.protect===i?'selected':''}>${i?'T'+i+'或更高':'不保護'}</option>`).join('')}</select></p>${k==='offline'?`<label><input type="checkbox" ${c.down?'checked':''} onchange="setting('offline','down',this.checked)">戰敗自動降階</label>`:''}`}
 function monsterGroups(){return [1,2,3,4].map(g=>fold('mob'+g,stepName(g),mobs.map((m,i)=>({m,i})).filter(x=>x.m.g===g&&x.m.mode===s.mode).map(({m,i})=>`<div class="line"><span>${m.name}<br><small>氣血 ${fmt(m.hp)} · 攻擊 ${fmt(m.attack)}</small></span><button onclick="selectTarget(${i})" ${enemy||arenaBusy||s.auto||!unlocked(m)?'disabled':''}>${s.target===i?'已選':'選擇'}</button></div>`).join(''),g===meta[s.level].step)).join('')}
@@ -2418,6 +2559,9 @@ function bagExpand133(){let q=expansionQuote131('bag');if(!q)return;if(s[q.curre
 daoLayerNode133().addEventListener('cancel',e=>{e.preventDefault();closeDaoLayer133()});
 daoLayerNode133().onclick=e=>{let d=daoLayerNode133();if(e.target!==d)return;let r=d.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)closeDaoLayer133()};
 
-let last=Date.now(),lastQi=last,lastUI=last;function tickQi(){let now=Date.now();accrue(lastQi,now);lastQi=now}let report='';try{let old=readProgress();if(old&&Number.isInteger(old.level)&&old.level>=0&&old.level<=MAX){s={...fresh(),...old};init();init131();if(old.version!==300){s.auto=false;s.target=0;s.version=300;note('V0.3 存檔轉換：保留境界與資源，舊裝備系統移除。')}if(!old.majorTargets){let t=legacyTargets[s.target];s.target=Math.max(0,mobs.findIndex(m=>m.i===t?.i&&m.mode===t?.mode));s.mode=mobs[s.target].mode;}s.majorTargets=true;let offlineStart131=s.time,sec=Math.min(172800,Math.max(0,(Date.now()-s.time)/1000));if(!s.economy130){s.legacyBoost130=Math.max(0,Number(s.boost2)||0);s.boost2=0;s.boostOn130=false;s.economy130=true;}migrateDao130();normalizeTarget130();let q=offlineAccrue130(s.time,Date.now());if(s.trialRun)trialFail();if(s.arena){migrate043();migrate053()}else{migrate053();migrate010();migrate011();arenaInit();migrate043()}migrate060();migrate093();migrate010();migrate011();migrate0111();migrate0120();migrate0124();refreshNpc130();arenaTick(Date.now());if(sec>=5)report=offlineRun(sec,offlineStart131)+'<br>修為 +'+fmt(q)}}catch(e){WendaoPlatform.startupError(e);throw e}init();init131();s.balance053=true;migrate011();arenaInit();s.arena.defDao131??=-1;migrate043();migrate060();migrate093();migrate010();migrate0111();migrate0120();migrate0124();s.dao130=true;s.economy130=true;s.version=300;s.majorTargets=true;normalizeTarget130();initPvp132();s.hp=maxhp();let hiddenAt=0;function suspend(){if(hiddenAt)return;rememberNormal133();clearEscape133();if(towerRun)towerEnd(false);if(arenaLive)arenaFinish(false,true);tickQi();if(s.trialRun)trialFail();enemy=null;s.hp=maxhp();hiddenAt=Date.now();save()}function resume(){if(!hiddenAt)return;let now=Date.now(),sec=Math.min(172800,Math.max(0,(now-hiddenAt)/1000));let offlineStart131=hiddenAt,q=offlineAccrue130(hiddenAt,now);lastQi=last=now;hiddenAt=0;arenaTick(now);let r=offlineRun(sec,offlineStart131);save();render();if(sec>=5)modal('修行歸來',r+'<br>修為 +'+fmt(q),null)}confirmNode093().addEventListener('cancel',e=>{e.preventDefault();closeConfirm093()});confirmNode093().onclick=e=>{let d=confirmNode093();if(e.target!==d)return;let r=d.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)closeConfirm093()};document.getElementById('modal').addEventListener('cancel' ,e=>{e.preventDefault();modalBack()});document.getElementById('modal').addEventListener('close',()=>{if(deferredCharacter&&tab===4&&!document.getElementById('modal').open)render()});document.addEventListener('visibilitychange',()=>document.hidden?suspend():resume());window.addEventListener('pagehide',suspend);window.addEventListener('pageshow',resume);setInterval(()=>{if(document.hidden||hiddenAt)return;let now=Date.now(),dt=(now-last)/1000;last=now;tickQi();arenaLiveTick(now);towerTick(dt);arenaTick(now);if(enemy){stepBattle(Math.min(dt,3));if(!activeChallenge133())clearEscape133()}else if(s.auto&&!s.trialRun){wait-=dt;if(wait<=0)fight()}autoSave(now);if(!document.getElementById('modal').open&&!confirmNode093().open&&!document.activeElement?.matches('input,select')){let refresh=now-lastUI>=1000;if(refresh){lastUI=now;renderHeader();refreshSigil131(now)}if(tab===1&&(enemy||s.auto)||tab===1&&refresh||tab===0&&refresh||tab===3&&refresh||tab===6&&questView132==="lundao"&&refresh)render(false)}},250);save();render();WendaoPlatform.finishStartup();if(report)modal('修行歸來',report,null);
+let last=Date.now(),lastQi=last,lastUI=last;function tickQi(){let now=Date.now();if(!WendaoPlatform.isPaused())accrue(lastQi,now);lastQi=now}let report='';try{let old=readProgress();if(old&&Number.isInteger(old.level)&&old.level>=0&&old.level<=MAX){s={...fresh(),...old};init();init131();if(old.version!==300){s.auto=false;s.target=0;s.version=300;note('V0.3 存檔轉換：保留境界與資源，舊裝備系統移除。')}if(!old.majorTargets){let t=legacyTargets[s.target];s.target=Math.max(0,mobs.findIndex(m=>m.i===t?.i&&m.mode===t?.mode));s.mode=mobs[s.target].mode;}s.majorTargets=true;let offlineStart131=s.time,sec=Math.min(172800,Math.max(0,(Date.now()-s.time)/1000));if(!s.economy130){s.legacyBoost130=Math.max(0,Number(s.boost2)||0);s.boost2=0;s.boostOn130=false;s.economy130=true;}migrateDao130();normalizeTarget130();let q=offlineAccrue130(s.time,Date.now());if(s.trialRun)trialFail();if(s.arena){migrate043();migrate053()}else{migrate053();migrate010();migrate011();arenaInit();migrate043()}migrate060();migrate093();migrate010();migrate011();migrate0111();migrate0120();migrate0124();refreshNpc130();arenaTick(Date.now());if(sec>=5)report=offlineRun(sec,offlineStart131)+'<br>修為 +'+fmt(q)}}catch(e){WendaoPlatform.startupError(e);throw e}init();init131();s.balance053=true;migrate011();arenaInit();s.arena.defDao131??=-1;migrate043();migrate060();migrate093();migrate010();migrate0111();migrate0120();migrate0124();s.dao130=true;s.economy130=true;s.version=300;s.majorTargets=true;normalizeTarget130();initPvp132();s.hp=maxhp();let hiddenAt=0;function suspend(){if(hiddenAt||WendaoPlatform.isPaused())return;rememberNormal133();clearEscape133();if(towerRun)towerEnd(false);if(arenaLive)arenaFinish(false,true);tickQi();if(s.trialRun)trialFail();enemy=null;s.hp=maxhp();hiddenAt=Date.now();save()}function resume(){if(!hiddenAt||WendaoPlatform.isPaused())return;let now=Date.now(),sec=Math.min(172800,Math.max(0,(now-hiddenAt)/1000));let offlineStart131=hiddenAt,q=offlineAccrue130(hiddenAt,now);lastQi=last=now;hiddenAt=0;arenaTick(now);let r=offlineRun(sec,offlineStart131);save();render();if(sec>=5)modal('修行歸來',r+'<br>修為 +'+fmt(q),null)}confirmNode093().addEventListener('cancel',e=>{e.preventDefault();closeConfirm093()});confirmNode093().onclick=e=>{let d=confirmNode093();if(e.target!==d)return;let r=d.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)closeConfirm093()};document.getElementById('modal').addEventListener('cancel' ,e=>{e.preventDefault();modalBack()});document.getElementById('modal').addEventListener('close',()=>{if(deferredCharacter&&tab===4&&!document.getElementById('modal').open)render()});document.addEventListener('visibilitychange',()=>document.hidden?suspend():resume());window.addEventListener('pagehide',suspend);window.addEventListener('pageshow',resume);setInterval(()=>{if(document.hidden||hiddenAt||WendaoPlatform.isPaused())return;let now=Date.now(),dt=(now-last)/1000;last=now;tickQi();arenaLiveTick(now);towerTick(dt);arenaTick(now);if(enemy){stepBattle(Math.min(dt,3));if(!activeChallenge133())clearEscape133()}else if(s.auto&&!s.trialRun){wait-=dt;if(wait<=0)fight()}autoSave(now);if(!document.getElementById('modal').open&&!confirmNode093().open&&!document.activeElement?.matches('input,select')){let refresh=now-lastUI>=1000;if(refresh){lastUI=now;renderHeader();refreshSigil131(now)}if(tab===1&&(enemy||s.auto)||tab===1&&refresh||tab===0&&refresh||tab===3&&refresh||tab===6&&questView132==="lundao"&&refresh)render(false)}},250);save();render();if(WendaoPlatform.finishStartup()){
+WendaoPlatform.registerGame({flush:()=>save(),confirmName:name=>WendaoPlatform.confirmName(name,valid=>{let old=s.playerName131;s.playerName131=valid;if(!saveFull()){s.playerName131=old;return false}last=lastQi=lastUI=Date.now();hiddenAt=0;render();return true})});
+if(report&&!WendaoPlatform.awaitingName())modal('修行歸來',report,null);
+}
 
 </script></html>
